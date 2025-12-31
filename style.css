@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #1f2632;
+  color: #cee3e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #323a49;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 420px;
+  position: relative;
+}
+
+.insight-id {
+  color: #52ffa8;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+
+.insight-text {
+  font-size: 1.4rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.4;
+}
+
+.generate-btn {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #52ffa8;
+  border: none;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.generate-btn:hover{
+    -webkit-box-shadow: 2px 4px 22px 8px rgba(82,255,168,0.73); 
+box-shadow: 2px 4px 22px 8px rgba(82,255,168,0.73);
+cursor: pointer;
+}
+a{
+    color: white;
+}
+a:hover{
+    font-size: 30px;
+    color: #52ffa8;
+    
+}
+.social{
+    text-align: center;
+}
